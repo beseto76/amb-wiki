@@ -272,6 +272,10 @@ if __name__ == "__main__":
                         help="Output machine-readable JSON instead of markdown")
     args = parser.parse_args()
 
+    # Piped stdout on Windows falls back to the locale codec (e.g. cp1252), which can't encode the ✅ markers.
+    if hasattr(sys.stdout, "reconfigure"):
+        sys.stdout.reconfigure(encoding="utf-8")
+
     results = run_health()
 
     if args.json:
