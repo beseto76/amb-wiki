@@ -117,3 +117,69 @@ Added source page for Miyazaki et al. (Ceram. Int. 44(8), 2018), the same group'
 
 ## [2026-09-19] query | Stress localization on AMB substrates and why Si3N4 over Al2O3/AlN
 Filed as syntheses/stress-localization-and-why-si3n4-over-al2o3.md after a user review that corrected the original framing: toughness (not CTE or thickness) is the deciding Si3N4 property; against AlN, AlN wins on conductivity at equal thickness; "fracture consistently in the ceramic" holds for the captured tests, not as a universal law (off-window braze conditions degrade the interface). Resolved the "~3.5 MPa·m^0.5" flag: the Dataintelo raw source uses ~3.5 for both AlN and Al2O3 in different passages, so no page was misattributed; clarified on the source page. Also noted the source's 3,000-cycle claim is "without delamination failure" (visible criterion) on the source page and ThermalCyclingReliability.md. Updated index.md.
+
+## [2026-10-01] query | Switching from Al2O3 DBC to Si3N4 AMB: die-attach solder impact
+Answered a customer scenario (traction inverter moving from alumina DBC to Si3N4 AMB: "do we need to change our die-attach paste?") as what changes for the joint plus the questions to ask the customer; filed as syntheses/dbc-to-amb-die-attach-impact.md. Wiki-sourced: Si3N4/Al2O3 conductivity, CTE values, toughness, AMB thickness options, substrate-level crack mode. Background (not in any source): solder homologous temperature, effective CTE vs copper thickness, baseplate-solder mismatch, reflow/finish effects. Data gaps recorded: no sources on die-attach alloys, power cycling/AQG 324, AMB surface finishes or silver sintering. Updated index.md.
+
+## [2026-10-03] ingest | Design to Cost Ag-Free Silicon Nitride AMB Substrate for Automotive Power Module Applications
+Heraeus vendor paper on condura®.ultra (Ag-free, non-vacuum-brazed Si3N4 AMB). Thermal shock 8,000 cycles at −55/+150 °C with no SAM-visible delamination; PD <1 pC; Rth stable after 1,000 h at 175 °C; 132 N/cm peel. Updated HeraeusElectronics, ActiveMetalBrazing (Ag-free / non-vacuum section), ThermalCyclingReliability, DirectBondCopper. Flagged: the delamination criterion may miss subsurface cracks (per Miyazaki 2017); the swing is milder.
+
+## [2026-10-03] ingest | Advanced Interconnection Technologies in Power Electronics for Improved Reliability and Performance (Heraeus, APEC 2022)
+Vendor slide deck: solder vs Ag-sinter property table, mAgic pastes, sintering on Ag/NiAu/bare-Cu AMB, >60× power-cycling life for sinter + Cu wire vs solder + Al wire, DTS®, "present" DCB/solder vs "future" AMB/sinter stack. Created DieAttach and PowerCycling concepts. Flagged: "5× thermal conductivity" Si3N4 vs Al2O3 vs ~3.75× from Rogers figures; high-lead solder 25 vs 30 W/m·K (Resonac).
+
+## [2026-10-03] ingest | Sintered Copper Paste (Resonac Asia Pacific)
+Vendor page: sintered Cu die attach, ~40× high-lead solder and ~5× sintered Ag power-cycling life at Tj,max 175 °C; 300 W/m·K; large-area grade for package-to-cooler. Created Resonac entity. Flagged tension: Resonac calls sintered Ag fatigue-prone, while the Choe/Chen TPEL paper found Ag sinter on Si3N4 AMB undamaged.
+
+## [2026-10-03] ingest | Pressureless Silver Sintering Property of SiC Device and ZTA AMB Substrate for Power Module (KETI, 2019)
+KETI 2019 (Korean, full text). Kyocera Ag paste on OSP-finished ZTA AMB; 150 µm stencil gives ~2.15% voids; thermal cycling (−50/150 °C × 500) cut shear strength 27.7 → 19.7 MPa with cracks along the AMB-Cu/Ag interface; 200 °C × 500 h storage raised it to 41.4 MPa (Cu-Ag interdiffusion). First ZTA data in the wiki. Updated Kyocera, ActiveMetalBrazing, PowerElectronicsPackaging. Flagged: "SiC Tj >300 °C" framing.
+
+## [2026-10-03] ingest | Current-Assisted Low-Temperature Silver Sinter Bonding to Silicon Carbide by Utilizing Ion Migration
+Osaka 2025 (Materials & Design, full text). DC current drives Ag-ion migration to bond bare SiC at room temperature (~20 MPa) and 150 °C, >70 MPa at higher Ag2O. Lab process work on a plated Cu disk; no AMB and no reliability testing. Created OsakaUniversity entity.
+
+## [2026-10-03] ingest | Real-Time Acoustic Emission Monitoring of Wear-Out Failure in SiC Power Electronic Devices During Power Cycling Tests
+Choe/Chen et al., IEEE TPEL 2020 (full text; filename says "chen" but first author is Choe). SiC SBD Ag-sintered on Si3N4 AMB (0.32 mm ceramic, 0.30 mm Cu), ΔTj 150 °C: VF +20% at 5,123 cycles from Al ribbon lift-off; Ag sinter undamaged. AE tracks crack stages; cracking mostly during cooling.
+
+## [2026-10-03] ingest | Micron-Sized Cu-Ag Composite Paste for Oxidation-Free Bare Cu Bonding in Air (Chen et al., 2023)
+Chen et al., JMRT 2023 (full text). 45.3 MPa Cu-Cu at 300 °C / 1 MPa in air; 114 W/m·K; >30 MPa after 250 °C × 500 h; SiC SBD on unmetallized AMB survives 10,000 power cycles (Tj,max 200 °C, ΔTj 175 °C, Rth <10% change). Flagged: "surpasses sintered Ag" claim vs higher vendor Ag/Cu sinter conductivities.
+
+## [2026-10-03] ingest | Confocal Raman Evaluation of Interfacial Residual Stress and Warpage with Sintered Cu Nanoparticle Interconnects (Yan et al., 2026)
+Yan et al., Applied Thermal Engineering 2026 (Fudan / TU Delft, full text). SiC / sintered Cu NP / Si3N4 AMB: about −335 MPa compressive at chip centre (abstract −334 vs conclusion −336); warpage flattens at 250 °C and reverses above it; analytical model within 5% once the sintering temperature is used as the stress-free reference. Flagged a garbled Si3N4 CTE value in the captured table. Batch also updated overview.md, index.md and the dbc-to-amb-die-attach-impact synthesis (several background points now sourced). Skipped raw/high-pressure-assisted-large-area-2400-mm2-… (captcha page, no content).
+
+## [2026-10-03] ingest | Silicon Nitride Substrates for Improved Performance in Power Electronics
+Rogers (M. Goetz) EEPower 2018. Same-layout −55/+150 °C cycling, 0.3 mm Cu, no dimples: AlN DBC 35, Al2O3 DBC 55, ZTA DBC 110, Si3N4 AMB no failure at 5,000. Rth: 0.32 mm Si3N4 AMB ≈ 0.63 mm AlN DBC. Updated RogersCorporation, ThermalCyclingReliability, ActiveMetalBrazing, DirectBondCopper, both substrate syntheses. Flagged: internal 45× vs 50×; 35 cycles vs the market report's 1,500–2,000 for DCB/AlN; Heraeus's '50×' likely shares this origin.
+
+## [2026-10-03] ingest | Effects of Metallization Thickness of Ceramic Substrates on the Reliability of Power Assemblies under High Temperature Cycling
+Dupont et al., Microelectronics Reliability 2006. AlN DBC at −30/180 °C: thicker Cu fractures the ceramic sooner; thicker backside Cu shortens AlSiC-baseplate solder life; dimples, Si3N4 AMB and DAB survive 800 cycles. Flagged: sample A/B thickness swap in the text; tensile vs bending strength.
+
+## [2026-10-03] ingest | Die Attach of Power Devices Using Silver Sintering – Bonding Process Optimisation and Characterization
+Buttay et al. (INSA Lyon / Nottingham, about 2011). Homologous-temperature rule (≥0.8); nano-Ag sinter on Curamik DBC and NiAu Denka Si3N4; roughness drives reproducibility; Ag doesn't bond to bare Ni; 52.3 MPa best on Si3N4. Updated Denka, DieAttach. Flagged: bare-Cu sintering contradicts Heraeus/Chen claims, likely paste-dependent.
+
+## [2026-10-03] ingest | Increasing Power Electronics Reliability With Solder Preform Technology
+Indium (J. Hertline), EEPower 2024. SAC-In preform (190–205 °C) for package-to-cooler attach; SnSb needs >240 °C peak, which can exceed mold Tg; −40/+125 °C × 1,000 on DBC + Ni-Cu baseplate comparable to SAC305/SnSb; SnAgIn cracked. Created IndiumCorporation entity.
+
+## [2026-10-03] ingest | Study of Thermal Stress Fluctuations at the Die-Attach Solder Interface Using the Finite Element Method
+USTB, Electronics 2022 (published Dec 2021). FEM of SiC / SAC405 / AlN DBC at 25–150 °C; effective DBC CTE formula (~6.5 ppm/K); interface stress rises with substrate CTE (recovery peak +302% from 8.5 to 26.5 ppm/K). Flagged garbled units (ppm/K for MPa).
+
+## [2026-10-03] ingest | Solder Die Attach Lifetime Characterization of SOT-227 Power MOSFET Module in a 3-Phase Inverter under Power Cycling
+Cheng & Hsu, Journal of Mechanics 2023. SAC305 die-attach life in SOT-227 Si MOSFET modules under power cycling (CFD + Anand FEM + Coffin-Manson); strain peaks at the die-corner interface; thicker solder (0.19 mm) extends life.
+
+## [2026-10-03] ingest | ECPE Guideline AQG 324: Qualification of Power Modules for Use in Power Electronics Converter Units in Motor Vehicles (Release 03.1/2021)
+ECPE AQG 324 Release 03.1/2021 (full text; delta matrix columns garbled). TST −40/+125 °C ≥1,000 cycles (Rth +20%); PCsec ton <5 s (chip-near), PCmin ton >15 s (chip-remote too); EOL VF +5% / Rth +20%; HTS 1,000 h; substrate and die-attach changes trigger delta qualification. Created AQG324 concept and ECPE entity. Confirms the market-report '1,000+ cycles −40/+125 °C' spec.
+
+## [2026-10-03] ingest | Guideline for Lifetime Calculation of Power Modules (Annex AQG 324)
+Thoben (FH Dortmund) & Reiter (Infineon), 2021. Mission profile → Rainflow → lifetime model → Miner; 10% lower Rth ≈ +40% life; baseplate-less vs direct-cooled 40–50 K hotter, >10× shorter life. Same text as AQG 324 Annex II.D (not independent). Created Infineon entity.
+
+## [2026-10-03] ingest | Physics-Informed Condition Monitoring of SiC Power Modules
+Scarpa et al. (Padova / Infineon), PHM 2026 preprint. Infineon 1.2 kV SiC modules with sintered Ag die attach: solder fatigue suppressed; wire-bond / bond-pad metallization fatigue dominates; Tvj,max ≈ 175 °C; AQG 324 EOL; cycle counts withheld.
+
+## [2026-10-03] ingest | Failure-Mechanism Transferability of Cumulative-Damage Features for Health State Estimation of SiC Power Modules
+Scarpa et al., IECON 2026 preprint. Infineon solder vs sintered SiC campaigns: solder → solder fatigue, sinter → wire lift-off; health estimators benchmarked across both. Batch also updated overview.md, index.md, DieAttach, PowerCycling and the dbc-to-amb-die-attach-impact synthesis (second evidence section). Skipped the byte-identical duplicate raw/amb-ceramic-substrate-market-2026-to-2034.md and the captcha file raw/high-pressure-assisted-large-area-2400-mm2-….
+
+## [2026-10-03] lint | Wiki health check
+Full lint over 85 pages (39 sources, 28 entities, 9 concepts, 4 syntheses plus index/overview/log). No broken links. One orphan (top-3-amb-suppliers-vs-heraeus, also still stale from the 2026-09-05 lint). Five low-inbound pages. Missing entity pages: Tong Hsing, Zhejiang TC Ceramic (both carried over from the last lint), plus Tesla, KETI and NGK/Niterra naming. Stale passages: overview intro and primary-source paragraphs, the overview's "nine-way" sizing claim (only seven bullets listed), the AMB "missing datum: copper CTE" note (now sourced in the Heraeus deck), the mitigation gaps in two syntheses (dimples now sourced), and (background) labels in the dbc-to-amb synthesis body that later sections now source. Contradictions reconfirmed (AlN DBC 35 vs 1,500–2,000 cycles; sintered-Ag fatigue; bare-Cu sintering; conductivity values). Carried over unfixed from the last lint: the top-10 vendor listicle still has no wikilinks to three entities it names. Report not yet saved.
+
+## [2026-10-03] query | AlN AMB vs Si3N4 AMB for a High-Power SiC Module
+Answered a customer scenario (thermal engineer wants AlN, reliability engineer wants Si3N4); filed as syntheses/aln-vs-si3n4-amb-for-high-power-sic.md. Wiki-sourced: conductivity and toughness figures, AlN/Si3N4 cycling data (Miyazaki, Rogers), 0.32 mm Si3N4 ≈ 0.63 mm AlN Rth parity, 10% Rth ≈ 40% life, PD at 0.32 mm. Background: share of module Rth from the ceramic layer; thinner tile = less insulation margin. Gaps recorded: no equal-thickness AlN AMB vs Si3N4 AMB comparison; Rth parity is vs AlN DBC. Linked from index.md, ActiveMetalBrazing and the stress-localization synthesis.
+
+## [2026-10-03] query | Copper thickness and die-attach mismatch (one-sentence summary)
+Added a one-sentence summary to point 1b of syntheses/dbc-to-amb-die-attach-impact.md: thicker copper outweighs the ceramic and the restraint fades with distance from the bonded interface, so the die-attach joint sees nearly free copper (17 vs 4 ppm/K) rather than 2.6 vs 4. The "outweighs" half is sourced (effective-CTE formula, USTB FEM); the distance-gradient half is marked background.

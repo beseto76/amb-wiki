@@ -2,8 +2,8 @@
 title: "Rogers Corporation"
 type: entity
 tags: [company, amb, substrate-manufacturer]
-sources: [amb-ceramic-substrate-market-2026-to-2034-intel-market-research, top-10-factories-for-metallized-ceramic-components, amb-substrate-market-size-sustainable-insights-and-growth-report-2033, curamik-metallized-ceramic-substrates, active-metal-brazing-rogers-corporation, dcb-and-amb-substrates-for-power-modules-market-research-report-2034, active-metal-brazed-amb-substrates-market-research-report-2034, amb-2030]
-last_updated: 2026-09-05
+sources: [amb-ceramic-substrate-market-2026-to-2034-intel-market-research, top-10-factories-for-metallized-ceramic-components, amb-substrate-market-size-sustainable-insights-and-growth-report-2033, curamik-metallized-ceramic-substrates, active-metal-brazing-rogers-corporation, dcb-and-amb-substrates-for-power-modules-market-research-report-2034, active-metal-brazed-amb-substrates-market-research-report-2034, amb-2030, silicon-nitride-substrates-for-improved-performance-in-power-electronics]
+last_updated: 2026-10-03
 ---
 
 ## Summary
@@ -19,6 +19,8 @@ A U.S.-based advanced materials manufacturer cited as one of the two leading tec
 - Global market leader in the combined DCB+AMB substrate market per Dataintelo (~top of a market where top-5 suppliers hold ~54% share); FY2024 net revenue ~$843M. In April 2025, commissioned an expanded AMB production line at Eschenbach, Germany to serve growing European SiC module demand ([[dcb-and-amb-substrates-for-power-modules-market-research-report-2034]]).
 - Ranked #2 AMB-only supplier by revenue share (14.7%, behind Kyocera's 18.2%) per Dataintelo's AMB-specific report ([[active-metal-brazed-amb-substrates-market-research-report-2034]]).
 
+- 2018 EEPower article by Rogers Germany's Manfred Goetz: under −55/+150 °C passive cycling with 0.3 mm Cu, Si3N4 AMB showed no failure at 5,000 cycles vs 35 (AlN DBC), 55 (Al2O3 DBC) and 110 (ZTA DBC). 0.32 mm Si3N4 AMB matches 0.63 mm AlN DBC on Rth ([[silicon-nitride-substrates-for-improved-performance-in-power-electronics]]).
+
 ## Connections
 - [[amb-ceramic-substrate-market-2026-to-2034-intel-market-research]] — source naming Rogers as a technology leader
 - [[amb-ceramic-substrate-market-report-dynamics-growth-drivers-future-outlook-2025-2033]] — source on curamik China capacity expansion
@@ -31,3 +33,4 @@ A U.S.-based advanced materials manufacturer cited as one of the two leading tec
 - [[dcb-and-amb-substrates-for-power-modules-market-research-report-2034]] — global DCB+AMB market leader, Eschenbach Germany AMB expansion
 - [[active-metal-brazed-amb-substrates-market-research-report-2034]] — ranked #2 AMB-only supplier (14.7% share)
 - [[TanakaPreciousMetals]] — upstream supplier of the Ag-Cu-Ti braze alloy class used in curamik AMB
+- [[silicon-nitride-substrates-for-improved-performance-in-power-electronics]] — Rogers comparison of Si3N4 AMB vs DBC ceramics
