@@ -1,0 +1,219 @@
+{
+  "main": {
+    "id": "6de7f2edec888b13",
+    "type": "split",
+    "children": [
+      {
+        "id": "e96bd4f2e3fee34a",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "38516cdd22c461ab",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "64e8d653b766e718",
+    "type": "split",
+    "children": [
+      {
+        "id": "972317e371a3e028",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f515512780892a44",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "339103abba08f8b0",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "ddbeca5041824f2b",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 272.79355239868164
+  },
+  "right": {
+    "id": "022326dac9b70fbb",
+    "type": "split",
+    "children": [
+      {
+        "id": "f7a98ab13c972a5f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "58c5a2735f84b69a",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "19d9021d30f5c36c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "5ca4ac44838b828b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "33ecd2f650593466",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "3475ec61460ef747",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "38516cdd22c461ab",
+  "lastOpenFiles": [
+    "wiki/syntheses/heavy-copper-on-thin-ceramic-benefits-and-cycling-risk.md",
+    "AMB Substrates Synthesis (Arial).pptx",
+    "wiki/syntheses/dbc-to-amb-die-attach-impact.md",
+    "wiki/syntheses/aln-vs-si3n4-amb-for-high-power-sic.md",
+    "wiki/entities/Amogreentech.md",
+    "wiki/concepts/PowerCycling.md",
+    "wiki/concepts/AQG324.md",
+    "wiki/syntheses/aln-vs-si3n4-amb-for-high-power-sic.md.tmp.26992.f193f8ca21d5",
+    "wiki/syntheses/aln-vs-si3n4-amb-for-high-power-sic.md.tmp.26992.e6bc3e367b30",
+    "wiki/syntheses/aln-vs-si3n4-amb-for-high-power-sic.md.tmp.26992.692d50055457",
+    "wiki/syntheses/aln-vs-si3n4-amb-for-high-power-sic.md.tmp.26992.e1535f101f7b",
+    "wiki/syntheses/aln-vs-si3n4-amb-for-high-power-sic.md.tmp.26992.224db929a38f",
+    "wiki/entities/KCC.md",
+    "wiki/syntheses/stress-localization-and-why-si3n4-over-al2o3.md",
+    "AMB Substrates Synthesis.html",
+    "~$AMB Substrates Synthesis.tmp",
+    "AMB Substrates Synthesis.pptx",
+    "wiki/concepts/ActiveMetalBrazing.md",
+    "wiki/concepts/DirectBondCopper.md",
+    "raw/effects-of-brazing-parameters-on-brazed-cu-si3n4-using-ag-cu-ti-filler-alloy.md",
+    "wiki/syntheses/top-3-amb-suppliers-vs-heraeus.md",
+    "AGENTS.md",
+    "wiki/entities/LXSemicon.md",
+    "wiki/overview.md",
+    "wiki/log.md",
+    "Clippings/Effect of Power Cycling and Heat Aging on Reliability and IMC Growth of Sn‐5Sb and Sn‐10Sb Solder Joints.md",
+    "wiki/entities/IndiumCorporation.md",
+    "wiki/entities/Infineon.md",
+    "wiki/entities/ECPE.md",
+    "wiki/sources/https-arxiv-org-pdf-2608-08365.md",
+    "wiki/sources/https-arxiv-org-pdf-2608-08363.md",
+    "wiki/sources/210322-aqg324-annex-guideline-lifetimecalculation-mt-tr-final-pdf.md",
+    "wiki/sources/https-ecpe-org-index-php-eid-dumpfile-f-30359-t-f-token-cbab0d6a7844bb815684bcae699892313b924ddb.md",
+    "wiki/sources/ufad043-pdf.md",
+    "Clippings"
+  ]
+}
