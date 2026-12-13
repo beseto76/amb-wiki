@@ -2,8 +2,8 @@
 title: "Active Metal Brazing (AMB)"
 type: concept
 tags: [substrate, power-electronics, ceramics]
-sources: [advanced-packaging-designs-keystone-project-1-publications-nlr, curamik-metallized-ceramic-substrates, active-brazing-filler-metal-products-tanaka, active-metal-brazing-rogers-corporation, dcb-and-amb-substrates-for-power-modules-market-research-report-2034, active-metal-brazed-amb-substrates-market-research-report-2034, effects-of-brazing-parameters-on-brazed-cu-si3n4-using-ag-cu-ti-filler-alloy, effect-of-high-temperature-cycling-on-crack-formation-and-cu-delamination-in-si3n4-amb-substrates, improved-thermal-fatigue-resistance-of-amb-substrates-using-tough-high-conductivity-si3n4]
-last_updated: 2026-09-19
+sources: [advanced-packaging-designs-keystone-project-1-publications-nlr, curamik-metallized-ceramic-substrates, active-brazing-filler-metal-products-tanaka, active-metal-brazing-rogers-corporation, dcb-and-amb-substrates-for-power-modules-market-research-report-2034, active-metal-brazed-amb-substrates-market-research-report-2034, effects-of-brazing-parameters-on-brazed-cu-si3n4-using-ag-cu-ti-filler-alloy, effect-of-high-temperature-cycling-on-crack-formation-and-cu-delamination-in-si3n4-amb-substrates, improved-thermal-fatigue-resistance-of-amb-substrates-using-tough-high-conductivity-si3n4, design-to-cost-ag-free-silicon-nitride-amb-substrate-for-automotive-power-module-applications-imapso, advanced-interconnection-technologies-in-power-electronics-for-improved-reliability-and-performance-, pressureless-silver-sintering-property-of-sic-device-and-zta-amb-substrate-for-power-module-journal-, chen-ieee-transaction-on-power-electronics-pdf, cu-ag-composite-pdf, 1-s2-0-s1359431125033885-main-pdf, silicon-nitride-substrates-for-improved-performance-in-power-electronics, effectsofmetallizationthicknessofceramicsubstrates-pdf, article-pdf]
+last_updated: 2026-10-03
 ---
 
 ## Summary
@@ -77,6 +77,17 @@ The hard part of AMB is the ceramic side; the copper side is ordinary silver bra
 - **Cycle life vs. copper thickness (now partly sourced):** at -40 to 250 °C, 0.30 mm Cu cracked Si3N4 beneath the copper corner by 100 cycles while 0.15 mm showed none in 1000, and AlN-AMB delaminated in 7-50 cycles ([[effect-of-high-temperature-cycling-on-crack-formation-and-cu-delamination-in-si3n4-amb-substrates]]). Untested at 0.5 / 0.8 mm; the market-report 3,000+ cycle figure remains non-thickness-specific. TANAKA's 0.8 / 0.32 / 0.8 mm heat-cycle test structure still has no recorded results ([[active-brazing-filler-metal-products-tanaka]]). Full analysis: [[ThermalCyclingReliability]].
 - **Ingested (abstract-level only):** the two Miyazaki papers, [[effect-of-high-temperature-cycling-on-crack-formation-and-cu-delamination-in-si3n4-amb-substrates]] (2017) and [[improved-thermal-fatigue-resistance-of-amb-substrates-using-tough-high-conductivity-si3n4]] (2018). Damage starts in the ceramic under the copper corner, and ceramic fracture toughness is the dominant lever. Full texts remain unread; see [[ThermalCyclingReliability]].
 
+## Ag-Free and Non-Vacuum Variants
+- Heraeus's condura®.ultra removes the Ag from the braze and brazes **without vacuum**, to cut cost. The bond still forms through a Ti–Si3N4 TiN reaction layer, but without the Ag-rich/Cu-rich phases of standard Ag-Cu-Ti braze. Vendor data: no SAM-visible delamination after 8,000 cycles at −55/+150 °C (0.5 mm Cu / 0.32 mm Si3N4), PD below 1 pC at 0.3–0.8 mm Cu, stable Rth after 1,000 h at 175 °C, 132 N/cm peel ([[design-to-cost-ag-free-silicon-nitride-amb-substrate-for-automotive-power-module-applications-imapso]]). This contradicts the general "AMB = vacuum brazing" description above for this product only.
+- **ZTA (zirconia-toughened alumina) as an AMB ceramic:** 28 W/m·K, 700 MPa bending strength, 4.5–5 MPa·m^0.5 toughness. That puts it between Al2O3 and Si3N4 in toughness, with conductivity close to alumina ([[pressureless-silver-sintering-property-of-sic-device-and-zta-amb-substrate-for-power-module-journal-]]).
+
+## Reliability and Rth vs DBC (Rogers, Dupont)
+- Same layout, −55/+150 °C: Si3N4 AMB showed no failure at 5,000 cycles vs 35–110 for AlN, Al2O3 and ZTA DBC. **0.32 mm Si3N4 AMB matches the Rth of 0.63 mm AlN DBC** ([[silicon-nitride-substrates-for-improved-performance-in-power-electronics]]). This is the first sourced support for "a tough ceramic can be thinner".
+- Si3N4 AMB also survived 800 cycles at −30/180 °C where AlN DBC with 200 µm Cu fractured by 90 ([[effectsofmetallizationthicknessofceramicsubstrates-pdf]]).
+
+## The Top Copper as a Die-Attach Surface
+The AMB top copper is also the surface the die is bonded to. Sources show sinter die attach on Ag, NiAu and bare-Cu AMB ([[advanced-interconnection-technologies-in-power-electronics-for-improved-reliability-and-performance-]]), OSP-protected Cu ([[pressureless-silver-sintering-property-of-sic-device-and-zta-amb-substrate-for-power-module-journal-]]), Ti/Ag-metallized Si3N4 AMB ([[chen-ieee-transaction-on-power-electronics-pdf]]) and unmetallized AMB Cu ([[cu-ag-composite-pdf]]). Si3N4 AMB is the substrate of Heraeus's "future" high-Tj stack (SiC + sinter + Cu wire) against the "present" DCB + solder + Al wire stack ([[advanced-interconnection-technologies-in-power-electronics-for-improved-reliability-and-performance-]]). A sintered die on Si3N4 AMB carries large residual stress and warpage set at the sintering temperature ([[1-s2-0-s1359431125033885-main-pdf]]). See [[DieAttach]] and [[PowerCycling]].
+
 ## Connections
 - [[heavy-copper-on-thin-ceramic-benefits-and-cycling-risk]] — synthesis: what heavy copper buys and its thermal-cycling risk
 - [[ThermalCyclingReliability]] — concept page: failure mode, copper-thickness and ceramic-toughness effects, cycle-count comparability
@@ -94,3 +105,11 @@ The hard part of AMB is the ceramic side; the copper side is ordinary silver bra
 - [[active-metal-brazed-amb-substrates-market-research-report-2034]] — AlN vs. Si3N4 material-share breakdown
 - [[TanakaPreciousMetals]] — upstream braze-alloy supplier
 - [[effects-of-brazing-parameters-on-brazed-cu-si3n4-using-ag-cu-ti-filler-alloy]] — peer-reviewed study: Cu/Si3N4 joint stack and Ti/temperature/hold-time process window
+- [[design-to-cost-ag-free-silicon-nitride-amb-substrate-for-automotive-power-module-applications-imapso]] — Heraeus Ag-free, non-vacuum Si3N4 AMB (condura®.ultra)
+- [[advanced-interconnection-technologies-in-power-electronics-for-improved-reliability-and-performance-]] — Heraeus: Si3N4 AMB vs Al2O3 claims; sintering on AMB surfaces
+- [[pressureless-silver-sintering-property-of-sic-device-and-zta-amb-substrate-for-power-module-journal-]] — ZTA AMB with pressureless Ag sinter
+- [[DieAttach]] — joints made onto AMB copper
+- [[PowerCycling]] — power-cycling tests on AMB
+- [[silicon-nitride-substrates-for-improved-performance-in-power-electronics]] — Rogers same-layout cycling and Rth comparison
+- [[effectsofmetallizationthicknessofceramicsubstrates-pdf]] — Cu thickness, dimples and Si3N4 under high-temperature cycling
+- [[aln-vs-si3n4-amb-for-high-power-sic]] — customer synthesis: AlN AMB vs Si3N4 AMB tradeoff and the deciding mission-profile question

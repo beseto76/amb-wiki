@@ -2,8 +2,8 @@
 title: "Heavy Copper on Thin Ceramic: What It Buys and the Thermal-Cycling Risk"
 type: synthesis
 tags: [amb, copper-thickness, reliability, thermal-cycling, query]
-sources: [active-metal-brazing-rogers-corporation, curamik-metallized-ceramic-substrates, amb-ceramic-substrate-market-2026-to-2034-intel-market-research, dcb-and-amb-substrates-global-market-share-and-ranking-overall-sales-and-demand-forecast-2025-2031, dcb-and-amb-substrates-for-power-modules-market-research-report-2034, active-metal-brazed-amb-substrates-market-research-report-2034, effects-of-brazing-parameters-on-brazed-cu-si3n4-using-ag-cu-ti-filler-alloy, active-brazing-filler-metal-products-tanaka, advanced-packaging-designs-keystone-project-1-publications-nlr, effect-of-high-temperature-cycling-on-crack-formation-and-cu-delamination-in-si3n4-amb-substrates, improved-thermal-fatigue-resistance-of-amb-substrates-using-tough-high-conductivity-si3n4]
-last_updated: 2026-09-19
+sources: [active-metal-brazing-rogers-corporation, curamik-metallized-ceramic-substrates, amb-ceramic-substrate-market-2026-to-2034-intel-market-research, dcb-and-amb-substrates-global-market-share-and-ranking-overall-sales-and-demand-forecast-2025-2031, dcb-and-amb-substrates-for-power-modules-market-research-report-2034, active-metal-brazed-amb-substrates-market-research-report-2034, effects-of-brazing-parameters-on-brazed-cu-si3n4-using-ag-cu-ti-filler-alloy, active-brazing-filler-metal-products-tanaka, advanced-packaging-designs-keystone-project-1-publications-nlr, effect-of-high-temperature-cycling-on-crack-formation-and-cu-delamination-in-si3n4-amb-substrates, improved-thermal-fatigue-resistance-of-amb-substrates-using-tough-high-conductivity-si3n4, silicon-nitride-substrates-for-improved-performance-in-power-electronics, effectsofmetallizationthicknessofceramicsubstrates-pdf, study-of-thermal-stress-fluctuations-at-the-die-attach-solder-interface-using-the-finite-element-met]
+last_updated: 2026-10-03
 ---
 
 ## Question
@@ -26,6 +26,12 @@ Why would a designer put up to ~800 µm of copper on a 0.25–0.32 mm ceramic (c
 - **Cycle-life figures in the wiki.** AMB withstands 3,000+ thermal-shock cycles (ΔT > 100 K) vs ~1,500–2,000 for DCB/AlN ([[dcb-and-amb-substrates-for-power-modules-market-research-report-2034]]); automotive specs call for 1,000+ cycles from −40 °C to +125 °C ([[active-metal-brazed-amb-substrates-market-research-report-2034]]).
 - **Substrate-alternative framing.** NREL treats ceramic CTE mismatch as a limit and pitches ODBC as having no metallization-thickness limit ([[advanced-packaging-designs-keystone-project-1-publications-nlr]]); DBC is capped at 1 mm ([[DirectBondCopper]]).
 
+### Update 2026-10-03
+- **Thin ceramic, now sourced:** 0.32 mm Si3N4 AMB matches 0.63 mm AlN DBC on Rth ([[silicon-nitride-substrates-for-improved-performance-in-power-electronics]]), confirming the "why the ceramic is thin" inference.
+- **The same copper-thickness effect shows up on a different substrate.** Dupont et al. (2006) tested AlN DBC rather than Si3N4 AMB. With 200 µm copper, the ceramic had cracked by cycle 90. With thinner 127 µm copper, it lasted until somewhere between cycle 301 and cycle 500; the range exists because cracks were only checked at intervals. Keeping the ceramic the same, the thinner copper lasted about 3–5 times longer. The thicker copper on the back face also shortened the life of the solder joining the substrate to the baseplate ([[effectsofmetallizationthicknessofceramicsubstrates-pdf]]).
+- **Mitigation now sourced:** edge **dimples** act as a local copper-thickness reduction (no failure at 800 cycles) ([[effectsofmetallizationthicknessofceramicsubstrates-pdf]]).
+- **Mechanics now sourced:** the effective substrate CTE formula shows thick Cu pulling the stack toward copper's CTE ([[study-of-thermal-stress-fluctuations-at-the-die-attach-solder-interface-using-the-finite-element-met]]). Copper strain hardening ratchets the ceramic stress ([[effectsofmetallizationthicknessofceramicsubstrates-pdf]]).
+
 ### Gaps
 - Partly closed: [[effect-of-high-temperature-cycling-on-crack-formation-and-cu-delamination-in-si3n4-amb-substrates]] ties cycle life to copper thickness at 0.15 vs 0.30 mm (-40 to 250 °C, abstract-level). Nothing yet at 0.5 / 0.8 mm or at automotive-range swings. The market-report 3,000-cycle figure remains non-thickness-specific and, per that paper, may reflect visual inspection that misses subsurface cracks.
 - [[active-brazing-filler-metal-products-tanaka]] describes a heat-cycle test structure of Cu 0.8 mm / Si3N4 0.32 mm / Cu 0.8 mm (the geometry in the question) but the wiki records no results.
@@ -35,3 +41,5 @@ Why would a designer put up to ~800 µm of copper on a 0.25–0.32 mm ceramic (c
 - [[ActiveMetalBrazing]] — process, Ti window and copper-side bonding behind this trade-off
 - [[DirectBondCopper]] — 1 mm copper cap and lower cycle life for DCB/AlN
 - [[PowerElectronicsPackaging]] — module context for heat spreading and cycling
+- [[silicon-nitride-substrates-for-improved-performance-in-power-electronics]] — Rth parity of thin Si3N4 with thick AlN
+- [[effectsofmetallizationthicknessofceramicsubstrates-pdf]] — copper thickness, dimples, solder life
